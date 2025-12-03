@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+scikit-learn
+pandas
+numpy
+joblib
+scapy
+requests
+dash
+plotly
+python-dotenv
+flask
+matplotlib
+pytest
+pyyaml
